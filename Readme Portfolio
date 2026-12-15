@@ -1,44 +1,29 @@
-##### Mon Portfolio
+# Mon portfolio
 
-Bienvenue sur mon portfolio personnel. Ce projet web a été développé avec ""HTML"", ""CSS"", et ""JavaScript"" pour mettre en valeur mes compétences, mes formations, et mes réalisations.
+Portfolio personnel réalisé en HTML, CSS et JavaScript pour présenter mes
+compétences, mes formations et mes projets.
 
-#### 🌐 Aperçu
+## Contenu
 
-Ce site présente :
+- Compétences en développement web et en programmation
+- Certificats Java, Python, Coding Foundations et CANTIC
+- Présentation et moyens de contact
 
-- 🎓 Mes certificats (Java, Python, Coding Foundations, CANTIC)
-- 👨‍💻 Mes compétences en développement web
-- 📸 Une photo personnelle
-- 🧩 Un style personnalisé avec des scripts interactifs
+## Structure
 
-### 🗂️ Structure du projet
+```text
+docs/
+├── index.html
+├── Style/style.css
+├── Script/script.js
+└── Images/
+    ├── Photo.png
+    └── certificats PDF
+```
 
-'''
-Portfolio_AMINE/
-├── Pages/
-│   ├── index.html
-│   ├── Style/style.css
-│   ├── Script/script.js
-│   └── Images/
-│       ├── [certificats].pdf
-│       ├── Photo.png
-├── .gitignore
-├── README.md
-'''
+## Publication avec GitHub Pages
 
-## 🚀 Déploiement
+Dans **Settings → Pages**, choisir la branche `main` et le dossier `/docs`
+comme source de publication. Après le déploiement, le portfolio sera accessible à :
 
-Ce site est hébergé gratuitement sur **GitHub Pages**.
-
-🔗 Accès en ligne : [https://tororio.github.io/Portfolio_AMINE](https://tororio.github.io/Portfolio_AMINE)
-
-## 📌 Objectifs
-
-- Créer une vitrine numérique accessible en ligne
-- Partager mes compétences
-
-
-
----
-
-Merci pour votre visite ! 🙏
+https://tororio.github.io/Portfolio_AMINE/
